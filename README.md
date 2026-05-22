@@ -56,14 +56,6 @@
 
 <div align="left" style="width: 100%"></div>
 
-###
-
-<div align="left">
-  <img src="https://raw.githubusercontent.com/garvitana17-glitch/garvitana17-glitch/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/garvitana17-glitch/garvitana17-glitch/languages-output/languages.svg" height="150" alt="languages graph"  />
-</div>
-
-###
 
 <p align="left">🧠 Currently Building:-<br>- Scalable backend architecture for GenAI Interview Platform . <br>- Secure authentication system using JWT + refresh token rotation with token blacklisting feature.<br>- AI-based resume + interview response evaluation pipeline .<br><br>📚 Problem Solving<br>- Consistently practicing Data Structures & Algorithms for interview preparation.<br>- Focused on pattern-wise learning.  <br>- Applying problem-solving skills to improve coding efficiency  .</p>
 
